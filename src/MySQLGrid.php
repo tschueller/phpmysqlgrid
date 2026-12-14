@@ -11,7 +11,7 @@
 // +----------------------------------------------------------------------+
 // | Authors:                                                             |
 // | - Klaus Reimer <k@ailis.de>                                          |
-// | - Thorsten Schüller <thorsten@schueller.me>                          |
+// | - Thorsten Schüller <development@schueller.me>                       |
 // +----------------------------------------------------------------------+
 
 namespace PhpMySQLGrid;
